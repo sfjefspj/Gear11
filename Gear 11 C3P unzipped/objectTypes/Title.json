@@ -1,0 +1,58 @@
+{
+	"name": "Title",
+	"plugin-id": "Sprite",
+	"sid": 876193154545182,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 240003367839138
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 1018,
+						"height": 238,
+						"originX": 0.5039292730844793,
+						"originY": 0.5084033613445378,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9196124,
+						"collisionPoly": {
+							"points": [
+								0.0009823182711198428,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0.0009823182711198428,
+								1
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 332587270319608,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

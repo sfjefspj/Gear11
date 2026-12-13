@@ -1,0 +1,13 @@
+{
+	"name": "Background",
+	"plugin-id": "TiledBg",
+	"sid": 941465689582459,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"Curb",
+		"Grass",
+		"Road"
+	]
+}

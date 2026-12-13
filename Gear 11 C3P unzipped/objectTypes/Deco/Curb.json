@@ -1,0 +1,29 @@
+{
+	"name": "Curb",
+	"plugin-id": "TiledBg",
+	"sid": 170088345248041,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Physics",
+			"name": "Physics",
+			"sid": 690547007649461
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 38,
+		"height": 64,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 3491686,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

@@ -1,0 +1,72 @@
+{
+	"name": "Gear",
+	"plugin-id": "Sprite",
+	"sid": 278465947702000,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 512,
+						"height": 260,
+						"originX": 0.5,
+						"originY": 0.9808429118773946,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3801312,
+						"collisionPoly": {
+							"points": [
+								0.4375,
+								0,
+								0.5625,
+								0,
+								0.640625,
+								0.03076923076923077,
+								0.6875,
+								0.06153846153846154,
+								0.765625,
+								0.13846153846153847,
+								0.8203125,
+								0.2153846153846154,
+								0.890625,
+								0.35384615384615387,
+								1,
+								1,
+								0,
+								1,
+								0.109375,
+								0.35384615384615387,
+								0.1796875,
+								0.2153846153846154,
+								0.234375,
+								0.13846153846153847,
+								0.3125,
+								0.06153846153846154,
+								0.390625,
+								0.015384615384615385
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 706466923853194,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "Score",
+	"plugin-id": "Text",
+	"sid": 779793034598780,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 857697185430891
+		}
+	],
+	"effectTypes": []
+}
